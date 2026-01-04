@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #333333;
+}
+
+#header {
+    background-color: #0076B6; 
+    color: white;            
+    text-align: center;  
+    padding: 20px;
+}
+
+#header h1 {
+    font-size: 30px;    
+    text-transform: uppercase; 
+}
+
+.slogan {
+    font-style: italic;
+    font-size: 14px;
+}
+
+.content-wrapper {
+    padding: 20px;
+}
+
+.section-title {
+    color: #005a8d;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.service-list li {
+    list-style-type: none;
+    margin-bottom: 8px;
+}
+
+.service-list li::before {
+    content: "🦷 ";
+}
+
+.service-list li:hover {
+    color: #0076B6;         
+    cursor: pointer;         
+    font-weight: bold;     
+    transition: 0.3s;       
+}
+.section-title + p {
+    margin-bottom: 10px;
+}
+
+p[type="warning"] {
+    color: red;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.highlight {
+    color: #0076B6;
+    font-style: italic;
+}
+
+.link-booking:hover {
+    color: #ff6600;
+    text-decoration: none;
+}
+
+#footer {
+    background-color: #0076B6;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 22px;
+}
